@@ -1,0 +1,316 @@
+.tailor-section {
+    margin-top: 48px;
+    margin-bottom: 40px;
+}
+
+.tailor-h2 {
+    font-size: 26px;
+    font-weight: 800;
+    text-align: center;
+    color: var(--text-primary);
+    margin: 0 0 8px;
+    letter-spacing: -0.5px;
+}
+
+.tailor-sub {
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin: 0 0 28px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tailor-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Sidebar */
+.tailor-sidebar {
+    background: #fff;
+    border-right: 1px solid var(--border-light);
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+}
+
+.tailor-task-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: transparent;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-family: inherit;
+    text-align: left;
+    width: 100%;
+    transition: all 0.15s;
+    margin-bottom: 2px;
+}
+
+.tailor-task-card:hover {
+    background: var(--surface);
+}
+
+.tailor-task-card.active {
+    background: #0f172a;
+}
+
+.tailor-task-card.active .task-card-label,
+.tailor-task-card.active .task-card-desc {
+    color: #fff;
+}
+
+.tailor-task-card.active .task-card-icon svg {
+    stroke: #fff;
+    fill: #fff;
+}
+
+.tailor-task-card:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.task-card-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.task-card-icon svg {
+    width: 20px;
+    height: 20px;
+    stroke: var(--text-secondary);
+    transition: stroke 0.15s;
+}
+
+.task-card-icon.active svg {
+    stroke: #fff;
+}
+
+.task-card-text {
+    flex: 1;
+}
+
+.task-card-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+    transition: color 0.15s;
+}
+
+.task-card-desc {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.4;
+    transition: color 0.15s;
+}
+
+.task-card-check {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.task-card-check input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #0f172a;
+}
+
+/* Right Panel */
+.tailor-panel {
+    display: flex;
+    flex-direction: column;
+    min-height: 500px;
+    background: #fff;
+}
+
+.tailor-panel-empty {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.btn-tailor-all {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 28px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.btn-tailor-all:hover:not(:disabled) {
+    background: #1e293b;
+}
+
+.btn-tailor-all:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.tailor-panel-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.tailor-panel-header-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface);
+    border-radius: 8px;
+}
+
+.tailor-panel-header-icon svg {
+    width: 18px;
+    height: 18px;
+    stroke: var(--text-secondary);
+}
+
+.tailor-panel-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.tailor-panel-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.tailor-panel-body {
+    flex: 1;
+    padding: 24px;
+    background: #fff;
+}
+
+.tailor-result-box {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    padding: 24px;
+    min-height: 300px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+    white-space: pre-wrap;
+}
+
+.tailor-result-box.loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.tailor-result-box.empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.tailor-result-text {
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+.tailor-panel-footer {
+    padding: 12px 24px;
+    border-top: 1px solid var(--border-light);
+    font-size: 12px;
+    color: var(--text-muted);
+    background: var(--surface);
+}
+
+.tailor-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+/* Spinner variants */
+.spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    display: inline-block;
+}
+
+.spinner-dark {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(0, 0, 0, 0.12);
+    border-top-color: var(--text-secondary);
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    display: inline-block;
+}
+
+.spinner-dark.sm {
+    width: 14px;
+    height: 14px;
+    border-width: 1.5px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 700px) {
+    .tailor-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .tailor-sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--border-light);
+    }
+}

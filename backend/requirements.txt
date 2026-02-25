@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-docx
+pdfplumber
+reportlab
+pydantic
+python-multipart
+ollama
+rapidfuzz
+markdown
+markdown_pdf

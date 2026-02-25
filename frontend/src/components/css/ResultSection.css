@@ -1,0 +1,159 @@
+.result-panel {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 28px 32px;
+    position: relative;
+    min-height: 360px;
+}
+
+/* Top row: "Match Score" heading leftside, circle badge right */
+.result-top-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.result-match-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin: 0;
+    letter-spacing: -0.4px;
+}
+
+/* Score circles */
+.score-circle {
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    border: 2.5px solid var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.score-circle.main {
+    width: 72px;
+    height: 72px;
+    border-width: 3px;
+}
+
+.score-circle.small {
+    width: 48px;
+    height: 48px;
+    border-width: 2px;
+}
+
+.score-circle-value {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.score-circle-value.small {
+    font-size: 13px;
+}
+
+/* Score grid for the four small circles */
+.score-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    padding: 8px 0;
+    background: var(--surface);
+    border-radius: var(--radius-md);
+    padding: 12px 16px;
+}
+
+.score-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.score-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+/* Analysis quote */
+.result-quote {
+    margin: 0 0 24px;
+    padding: 16px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    font-size: 13.5px;
+    font-style: italic;
+    color: var(--text-secondary);
+    line-height: 1.65;
+    text-align: center;
+}
+
+/* Skill section */
+.result-skill-section {
+    margin-top: 24px;
+}
+
+.result-skill-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    color: #16a34a;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.result-skill-header.missing {
+    color: #dc2626;
+}
+
+.result-skill-divider {
+    height: 1px;
+    background: var(--border-light);
+    margin-bottom: 14px;
+}
+
+.result-skill-list {
+    flex-direction: column;
+    gap: 14px;
+}
+
+.result-skill-item {
+    padding: 0 0;
+}
+
+.result-skill-name {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.result-skill-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .score-grid {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .score-item {
+        flex: 1 0 40%;
+    }
+}

@@ -1,0 +1,107 @@
+.preview-panel {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 400px;
+    overflow: hidden;
+}
+
+.preview-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.preview-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+/* The "Extracted PDF Text" pill tag button */
+.btn-extracted-tag {
+    padding: 5px 14px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    font-family: inherit;
+    transition: border-color 0.15s, color 0.15s;
+    white-space: nowrap;
+}
+
+.btn-extracted-tag:hover:not(:disabled) {
+    border-color: var(--text-primary);
+    color: var(--text-primary);
+}
+
+.btn-extracted-tag:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+/* Body = line gutter + textarea side by side */
+.preview-body,
+.preview-empty {
+    display: flex;
+    flex: 1;
+    overflow: auto;
+}
+
+.preview-line-gutter {
+    display: flex;
+    flex-direction: column;
+    background: #fafafa;
+    border-right: 1px solid var(--border-light);
+    min-width: 44px;
+    user-select: none;
+    padding: 12px 0;
+    flex-shrink: 0;
+}
+
+.preview-line-num {
+    padding: 0 10px;
+    font-size: 12px;
+    font-family: 'Menlo', 'Monaco', monospace;
+    color: #d1d5db;
+    line-height: 1.7;
+    text-align: right;
+}
+
+.preview-textarea {
+    flex: 1;
+    border: none;
+    outline: none;
+    resize: none;
+    padding: 12px 16px;
+    font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+    background: transparent;
+    white-space: pre;
+    overflow-wrap: normal;
+}
+
+.preview-empty-area {
+    flex: 1;
+}
+
+.preview-panel-footer {
+    border-top: 1px solid var(--border-light);
+    padding: 8px 20px;
+    font-size: 12px;
+    color: var(--text-muted);
+    background: #fafafa;
+}
